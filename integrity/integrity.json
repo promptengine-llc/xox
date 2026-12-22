@@ -1,9 +1,9 @@
 {
  "v": 1,
  "site": "xox.is",
- "sw": "xox-v12.21-and112",
- "n": 8,
- "at": "2026-12-18",
+ "sw": "xox-v12.22-arr1",
+ "n": 9,
+ "at": "2026-12-22",
  "files": {
   "app.js": "1000685606bdfe3170a0f7e3e3c45bb25f41089d754720a986935c71dea202c7",
   "blog/a-new-key-with-every-reply/ar/index.html": "410efaa88725d9f0dcfabf0cb9985a8455f7603cd5656cba3c763f96a96ea264",
@@ -294,7 +294,7 @@
   "get/zh/index.html": "6b3c31707f5d06d020be94eca1a0620e51209bfd9a3e1af8c27d847459e0951d",
   "group.html": "60b7e411ceb1dda6115d58e5f8400f9cc78b5534d455f9d36bc28227d85ad464",
   "group.js": "579132cae6d67ff3badcf61b599a0a8ed06df43af846ff7964cbb0bc0af85e15",
-  "index.html": "ce098e6951adb7d797dd614832d89ca48a24f76068a6326e37bfe536fa2870a3",
+  "index.html": "0b0467aca875560ebcd2be9a56e0e545b0b3e79b3e4af8d772a583fc81d194f0",
   "integrity.html": "d3e2615eba97735f618d9c5f16bcde638c64ae91c99c0a6501d33096a3f10fc9",
   "integrity.js": "d89eccd14b37b8f430a6569bfe94f5ea7c4ec4c0462c40ef710c082ee88f5448",
   "join.css": "a6323a3c9d950a3d741066842896969022baaf6db6bd98529dea97cb66573a92",
@@ -321,7 +321,7 @@
   "sfx.js": "21ce591d34ada1a8017d3f1993ca219773d3055f39a9d6cf7120741899aa2fad",
   "support/index.html": "8d62c212e331a00765eb2a53fb69c280edcdef16631e436dc3cff7919c01e240",
   "support/lang.js": "380b2b38211979d31132b7be3064a784eee21f6dad68fb9a1bae8a3df7b5149b",
-  "sw.js": "50b691e9c5477d4c5ea5035f3fac12110bc25ca223420c636bead1c963d56bd8",
+  "sw.js": "d316e8ab86cf71e0a4c3d17e402e4630a4721556e65233c8b6ae0e4ee6703af6",
   "terms/ar/index.html": "b11c1b587bdf1b298777945a9179d2018175db1eb1e0242ec93675389880d6b3",
   "terms/de/index.html": "db822d8f5a1b42605aaf616970e820187edc2381653f166d72df45067d31a9c4",
   "terms/es/index.html": "01e2457dce0b32c2ca6e145ebd1812f56e22a9fdf6408ae10c233d6ad07541af",
@@ -348,7 +348,7 @@
   "xox-group.js": "5252152a9d3ee26c1f5b799f5d977e023e242660af08ea5fd627c3981f271b38",
   "xox-grp.js": "bc83069f22c675a01b4138025459898d3a62c64b002f7c07704d160ede4ae7da",
   "xox-guard.js": "982871ec7bc536f73c9d021d5f973c78f26dff6ebd9515d9a4281c7ba0e3dd64",
-  "xox-hub.js": "0dce843b42107a54ca1156ab34a2f77d2e79e2690ee1d5f4937002b4896b589b",
+  "xox-hub.js": "02aa3a3f206a58578280113f6ae14426cabb76311aec79c2446af73d2e1dadf1",
   "xox-identities.js": "fd46e1664825981ed33c72652732b95fa57da65a230411eb1a6aad8f710c1e20",
   "xox-license-client.js": "b5239683ad5b42bdc89d820b6cd11eba1d8b891417754631ca8e08da6ff41bc7",
   "xox-miniapp.html": "83d648b84bd886cd8edea37839795d26320d1c1f400ef19085fa21fc5c839401",
@@ -368,6 +368,6 @@
   "xox-upd.js": "3b3fc378f678a7f31fd160e2ff28ea878f2928b4e463cd9ade75719dc9caa7d7",
   "xox-vault-crypto.js": "97707f79836dafe0b8c8ab8d907801980bac16798c7e84aa3045d0a5dd0e571a",
   "xox-vault.js": "38b43ca2633fa6beb99b1957d006dd30bdeb6f6fc5a6685d4866c011dde14658",
-  "xoxme.js": "6fa28b6ff294a7b692d73d88a11961c2febd66d68e8a4b0745f92812656a4e8f"
+  "xoxme.js": "b4a44a0fd9aed9869afc333738c990edeee4f4fd143739926980624a8f30e837"
  }
 }
