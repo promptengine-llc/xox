@@ -1,11 +1,11 @@
 {
  "v": 1,
  "site": "xox.is",
- "sw": "xox-v12.26-qr2",
- "n": 12,
+ "sw": "xox-v12.27-vol2",
+ "n": 13,
  "at": "2026-12-23",
  "files": {
-  "app.js": "01e5428e29789c6fe6b012e330d8239e238776307b241d0755c0187bbe66c2fe",
+  "app.js": "e2cd3dc2bfbbd967ecd12550c457c53c541c1af0656e39c9e9a4d174ecd8a5df",
   "blog/a-new-key-with-every-reply/ar/index.html": "410efaa88725d9f0dcfabf0cb9985a8455f7603cd5656cba3c763f96a96ea264",
   "blog/a-new-key-with-every-reply/de/index.html": "8eef4a6c2ea0d8f19a717d12bbf222fc08884223fd0feebffd4a27f7a0fb8730",
   "blog/a-new-key-with-every-reply/es/index.html": "6684c9c53059e9adc7a667dd443b2e0e08defd77aae70ab4d1ca1355bc43ba1e",
@@ -294,7 +294,7 @@
   "get/zh/index.html": "6b3c31707f5d06d020be94eca1a0620e51209bfd9a3e1af8c27d847459e0951d",
   "group.html": "dcc428b210d99797008ba9387c40084b3cc44a025f5aca987348555018b82560",
   "group.js": "212e5993b291412cb04dc479ad2b90d2324d4ad64edd60646c982f40e5f339a5",
-  "index.html": "ce59f800f38b7417c67a801fbae524320a9216349c3c26b47e0899cae90d577a",
+  "index.html": "376c2dbc99744c1b54f6eed3c39923f5483833501779435871216d63a1bc17cb",
   "integrity.html": "d3e2615eba97735f618d9c5f16bcde638c64ae91c99c0a6501d33096a3f10fc9",
   "integrity.js": "d89eccd14b37b8f430a6569bfe94f5ea7c4ec4c0462c40ef710c082ee88f5448",
   "join.css": "a6323a3c9d950a3d741066842896969022baaf6db6bd98529dea97cb66573a92",
@@ -321,7 +321,7 @@
   "sfx.js": "21ce591d34ada1a8017d3f1993ca219773d3055f39a9d6cf7120741899aa2fad",
   "support/index.html": "8d62c212e331a00765eb2a53fb69c280edcdef16631e436dc3cff7919c01e240",
   "support/lang.js": "380b2b38211979d31132b7be3064a784eee21f6dad68fb9a1bae8a3df7b5149b",
-  "sw.js": "d8b70b973bdb9849a2b098edf40f4b5b70150593718e4b600b5eeea4c4e6550a",
+  "sw.js": "beb242bab79146908181092dac163b401ac0e4d99f5db3656740ec8ea55942de",
   "terms/ar/index.html": "b11c1b587bdf1b298777945a9179d2018175db1eb1e0242ec93675389880d6b3",
   "terms/de/index.html": "db822d8f5a1b42605aaf616970e820187edc2381653f166d72df45067d31a9c4",
   "terms/es/index.html": "01e2457dce0b32c2ca6e145ebd1812f56e22a9fdf6408ae10c233d6ad07541af",
@@ -368,6 +368,6 @@
   "xox-upd.js": "3b3fc378f678a7f31fd160e2ff28ea878f2928b4e463cd9ade75719dc9caa7d7",
   "xox-vault-crypto.js": "97707f79836dafe0b8c8ab8d907801980bac16798c7e84aa3045d0a5dd0e571a",
   "xox-vault.js": "38b43ca2633fa6beb99b1957d006dd30bdeb6f6fc5a6685d4866c011dde14658",
-  "xoxme.js": "d9a4386196a10b5fd8e3e7be2fd450675205ba9dea8828161cffbf019d2e1e7c"
+  "xoxme.js": "8c625c66fa3ffad92ced3e891c84804c16f484ca33ba7c82ce26fa3afc0df0dd"
  }
 }
