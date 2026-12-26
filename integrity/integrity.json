@@ -1,8 +1,8 @@
 {
  "v": 1,
  "site": "xox.is",
- "sw": "xox-v12.61-pulido5",
- "n": 45,
+ "sw": "xox-v12.62-contraste2",
+ "n": 46,
  "at": "2026-12-26",
  "files": {
   "app.js": "ff572b1b4a6fe06c770cb65c1ae06a4ca7db44ccd2bc701c3653bbd1b37da502",
@@ -317,7 +317,7 @@
   "get/zh/index.html": "cf25e7e82dfef4a4191bc93064ee412e4be78b8a055d3e689257ec5282e67eee",
   "group.html": "6c7f22e81b5c9ddbaf8ef1c7b67cdac8f8c474a3bb2fce15c536ff80ffdb69ef",
   "group.js": "5d5b888d2eb632fb02ae940a4465a797eb559513b91e1c02e49ae840510e98e2",
-  "index.html": "0ba231f96c4ce2f41ce3f527c59c8ed2089011c75194772cbc4a92e853eb6fa4",
+  "index.html": "8440f98270376699a9eb649583b19607f51e5acd82aa1ca6a35aee41d62b6188",
   "integrity.html": "d3e2615eba97735f618d9c5f16bcde638c64ae91c99c0a6501d33096a3f10fc9",
   "integrity.js": "d89eccd14b37b8f430a6569bfe94f5ea7c4ec4c0462c40ef710c082ee88f5448",
   "join.css": "a6323a3c9d950a3d741066842896969022baaf6db6bd98529dea97cb66573a92",
@@ -344,7 +344,7 @@
   "sfx.js": "21ce591d34ada1a8017d3f1993ca219773d3055f39a9d6cf7120741899aa2fad",
   "support/index.html": "8d62c212e331a00765eb2a53fb69c280edcdef16631e436dc3cff7919c01e240",
   "support/lang.js": "380b2b38211979d31132b7be3064a784eee21f6dad68fb9a1bae8a3df7b5149b",
-  "sw.js": "e9154d44cab8a2870d5fdd7fc066c5718737ef57ea1551a67f7c358c9563c0fe",
+  "sw.js": "0c2fa605d634b4bd0acbf915333fe1cc64cab8f5a04881b63c7892b80ea453ad",
   "terms/ar/index.html": "b11c1b587bdf1b298777945a9179d2018175db1eb1e0242ec93675389880d6b3",
   "terms/de/index.html": "db822d8f5a1b42605aaf616970e820187edc2381653f166d72df45067d31a9c4",
   "terms/es/index.html": "01e2457dce0b32c2ca6e145ebd1812f56e22a9fdf6408ae10c233d6ad07541af",
