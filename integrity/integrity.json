@@ -1,11 +1,11 @@
 {
  "v": 1,
  "site": "xox.is",
- "sw": "xox-v12.63-juegos3",
- "n": 47,
+ "sw": "xox-v12.64-llamada2",
+ "n": 48,
  "at": "2026-12-26",
  "files": {
-  "app.js": "ff572b1b4a6fe06c770cb65c1ae06a4ca7db44ccd2bc701c3653bbd1b37da502",
+  "app.js": "19ea8f16bc13e9b1624f31a51f4c82298f23e89016e7acb74a117c8eaad705a9",
   "blog/a-new-key-with-every-reply/ar/index.html": "410efaa88725d9f0dcfabf0cb9985a8455f7603cd5656cba3c763f96a96ea264",
   "blog/a-new-key-with-every-reply/de/index.html": "8eef4a6c2ea0d8f19a717d12bbf222fc08884223fd0feebffd4a27f7a0fb8730",
   "blog/a-new-key-with-every-reply/es/index.html": "6684c9c53059e9adc7a667dd443b2e0e08defd77aae70ab4d1ca1355bc43ba1e",
@@ -315,9 +315,9 @@
   "get/ru/index.html": "e0627282420fecb1cf0c4fc432d6e7b1501900becf92c40ffe1ec2fca67fd593",
   "get/tr/index.html": "40e298f0f6e68dd7f7c1e3645b8fb490a1a7649f9c3cb705fda714a095f03d0e",
   "get/zh/index.html": "cf25e7e82dfef4a4191bc93064ee412e4be78b8a055d3e689257ec5282e67eee",
-  "group.html": "6c7f22e81b5c9ddbaf8ef1c7b67cdac8f8c474a3bb2fce15c536ff80ffdb69ef",
+  "group.html": "163151d0926706d2284d1a2e3993f1c9a04723e6ef19d0780c188e03385e792e",
   "group.js": "5d5b888d2eb632fb02ae940a4465a797eb559513b91e1c02e49ae840510e98e2",
-  "index.html": "8b0d21ccd354270138d662ab4b623c8dbcd89e70b5f9bf6c34b6a001a08e68be",
+  "index.html": "e2f981bcfb732ff5b1ee3a82fe677495f357e4200cfa44e90baf1e8ecc30951c",
   "integrity.html": "d3e2615eba97735f618d9c5f16bcde638c64ae91c99c0a6501d33096a3f10fc9",
   "integrity.js": "d89eccd14b37b8f430a6569bfe94f5ea7c4ec4c0462c40ef710c082ee88f5448",
   "join.css": "a6323a3c9d950a3d741066842896969022baaf6db6bd98529dea97cb66573a92",
@@ -344,7 +344,7 @@
   "sfx.js": "21ce591d34ada1a8017d3f1993ca219773d3055f39a9d6cf7120741899aa2fad",
   "support/index.html": "8d62c212e331a00765eb2a53fb69c280edcdef16631e436dc3cff7919c01e240",
   "support/lang.js": "380b2b38211979d31132b7be3064a784eee21f6dad68fb9a1bae8a3df7b5149b",
-  "sw.js": "35c8213169b93f3d43f631c6b6f4190db92a4a3784e97b4a5550add1a9e57a67",
+  "sw.js": "add77ada3c1e159c4bd2c793341f3c2ddcb1c8c202564948c27dcc9f5a9ceb5d",
   "terms/ar/index.html": "b11c1b587bdf1b298777945a9179d2018175db1eb1e0242ec93675389880d6b3",
   "terms/de/index.html": "db822d8f5a1b42605aaf616970e820187edc2381653f166d72df45067d31a9c4",
   "terms/es/index.html": "01e2457dce0b32c2ca6e145ebd1812f56e22a9fdf6408ae10c233d6ad07541af",
@@ -358,7 +358,7 @@
   "terms/zh/index.html": "5be5cb6cf5c07ffdf655de5c84065aed285f4d7c96569005ce583c154053c737",
   "transparency.html": "03feb0968c49bb3598a0ba51f91a35e95e1220b9ca70fac0b74915312ab78f53",
   "transparency.js": "6d6571ac0d99410ec052e3c6bc3b784cdae0d716bedbdb7f24f97b1ef650fff4",
-  "xox-appmode.js": "1ac80541ef12ee772172cabdea85eb78b2a9cf8c49df50d74fc99c786ffc3c54",
+  "xox-appmode.js": "8c24ab6abb4b18e7bb320b7e540df7ebe4fcbd7395bb0e4e3734f9929c99d865",
   "xox-avatar.js": "929faf6e8f002d50c050097b3c2756e96fe5ca6ad6c779cf0346f08680e243ee",
   "xox-boot.js": "d64ed45b984e71f11b4848a91ae21d69310f8c87efec315866b107f614b2bd63",
   "xox-botbox.html": "10f7d057924e12c1c2acc8a464d71813511529f957a350502f2290e483e965d7",
@@ -371,7 +371,7 @@
   "xox-group.js": "a150bb66a0e422d019fc0b3e83087f5d9d570b1d865f1c9d712d93ccba590e72",
   "xox-grp.js": "bc83069f22c675a01b4138025459898d3a62c64b002f7c07704d160ede4ae7da",
   "xox-guard.js": "982871ec7bc536f73c9d021d5f973c78f26dff6ebd9515d9a4281c7ba0e3dd64",
-  "xox-hub.js": "48e383df4ee971c12209bf7629738ed958cfcdf9d5c5f75061dccccf6c62dd21",
+  "xox-hub.js": "ac293d882c9666b8bd3ca827a404bcfae5f494bc63f9124612028a8344c25295",
   "xox-identities.js": "4173ac45193bc8363d5b1483ddadf6e82e48e20db0e9e8b68485542ee8332a34",
   "xox-license-client.js": "1651d476f2c8261587e075f647ddad89b86dc726d9235ab3c859386e49ff6ac0",
   "xox-miniapp.html": "83d648b84bd886cd8edea37839795d26320d1c1f400ef19085fa21fc5c839401",
@@ -391,6 +391,6 @@
   "xox-upd.js": "3b3fc378f678a7f31fd160e2ff28ea878f2928b4e463cd9ade75719dc9caa7d7",
   "xox-vault-crypto.js": "97707f79836dafe0b8c8ab8d907801980bac16798c7e84aa3045d0a5dd0e571a",
   "xox-vault.js": "38b43ca2633fa6beb99b1957d006dd30bdeb6f6fc5a6685d4866c011dde14658",
-  "xoxme.js": "1f63dcaeb55ab77aac43b076fd63d7c7334acda94d0c40d7696d2f9c2bca6d24"
+  "xoxme.js": "9fa720f931c6f07975f030916e2ca0802cd64c2dcda6a63f6860067ca0235fd2"
  }
 }
