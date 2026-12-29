@@ -1,10 +1,11 @@
 {
  "v": 1,
  "site": "xox.is",
- "sw": "xox-v13.08-conoce2",
- "n": 87,
+ "sw": "xox-v13.09-about1",
+ "n": 88,
  "at": "2026-12-29",
  "files": {
+  "about/index.html": "9a6fa49b39f163e3c4a92b4997bc36a73375a87c22e5cdfa160b9b16fba87b92",
   "app.js": "19ea8f16bc13e9b1624f31a51f4c82298f23e89016e7acb74a117c8eaad705a9",
   "blog/a-new-key-with-every-reply/ar/index.html": "410efaa88725d9f0dcfabf0cb9985a8455f7603cd5656cba3c763f96a96ea264",
   "blog/a-new-key-with-every-reply/de/index.html": "8eef4a6c2ea0d8f19a717d12bbf222fc08884223fd0feebffd4a27f7a0fb8730",
@@ -366,7 +367,7 @@
   "sfx.js": "21ce591d34ada1a8017d3f1993ca219773d3055f39a9d6cf7120741899aa2fad",
   "support/index.html": "8d62c212e331a00765eb2a53fb69c280edcdef16631e436dc3cff7919c01e240",
   "support/lang.js": "380b2b38211979d31132b7be3064a784eee21f6dad68fb9a1bae8a3df7b5149b",
-  "sw.js": "6d8aaff1c47f574261aaa9cf67b1381469cbde1d64e2bd8afce70f326d87eb9e",
+  "sw.js": "2fbfaacdf6b0f0b661043067741f287fb7d18491c4ca2bd7bbf86e09c6c76ff6",
   "terms/ar/index.html": "b11c1b587bdf1b298777945a9179d2018175db1eb1e0242ec93675389880d6b3",
   "terms/de/index.html": "db822d8f5a1b42605aaf616970e820187edc2381653f166d72df45067d31a9c4",
   "terms/es/index.html": "01e2457dce0b32c2ca6e145ebd1812f56e22a9fdf6408ae10c233d6ad07541af",
