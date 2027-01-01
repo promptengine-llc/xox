@@ -1,12 +1,12 @@
 {
  "v": 1,
  "site": "xox.is",
- "sw": "xox-v13.35-link1",
- "n": 107,
+ "sw": "xox-v13.36-link2",
+ "n": 108,
  "at": "2027-01-01",
  "files": {
   "about/index.html": "9a6fa49b39f163e3c4a92b4997bc36a73375a87c22e5cdfa160b9b16fba87b92",
-  "app.js": "011a4c871afb16eb636d44bdc0d32c10a5d1e33f989cc0e89d222e257a21b520",
+  "app.js": "44d5c4dada4e7ff3443b7d3c8d05c8d7766a2ff843c18ea4ac15da19a4a5e5d7",
   "apps.html": "165bc6e0ab37e1d34d2774abf6add36e8d2b04cc5076a40c744bb701f8b4ab55",
   "blog/a-new-key-with-every-reply/ar/index.html": "410efaa88725d9f0dcfabf0cb9985a8455f7603cd5656cba3c763f96a96ea264",
   "blog/a-new-key-with-every-reply/de/index.html": "8eef4a6c2ea0d8f19a717d12bbf222fc08884223fd0feebffd4a27f7a0fb8730",
@@ -352,7 +352,7 @@
   "get/zh/index.html": "7bfe3f410f1aa7d2cfdeed75d71d59cd6b94e4bd023355151ffc70902d769ecd",
   "group.html": "f1b870c33099eb3589f7a2cb3e99f4fa3fab1001d8c6c547f7a9ca9f83d438c9",
   "group.js": "8b3444d351bce5649c3a363c4b552d7fa535ad778a14a51c81d352e32233b0e0",
-  "index.html": "b2a8067820daaac59f11da2a0f49226af534988273a7fb2eec81f35346b23a85",
+  "index.html": "09c62c7136f3dbe1807b2175686eeabedc19e5cc6de7e1cfc09993bc7d1bf27e",
   "integrity.html": "cc4aab7e142b7ce66d5a3d9ac8c4a8900b2868033ddd39d91ad36911aca40a96",
   "integrity.js": "d89eccd14b37b8f430a6569bfe94f5ea7c4ec4c0462c40ef710c082ee88f5448",
   "join.css": "a6323a3c9d950a3d741066842896969022baaf6db6bd98529dea97cb66573a92",
@@ -392,7 +392,7 @@
   "sfx.js": "21ce591d34ada1a8017d3f1993ca219773d3055f39a9d6cf7120741899aa2fad",
   "support/index.html": "8d62c212e331a00765eb2a53fb69c280edcdef16631e436dc3cff7919c01e240",
   "support/lang.js": "380b2b38211979d31132b7be3064a784eee21f6dad68fb9a1bae8a3df7b5149b",
-  "sw.js": "6b2b72f3385c6cfe250bf9c3337914b3ee858f8f8e168114193e46211f910c7c",
+  "sw.js": "b10bd1ccf650b9e68c45e8accf49dd0abc0dab587999f1e8eb51c11da866121f",
   "terms/ar/index.html": "b11c1b587bdf1b298777945a9179d2018175db1eb1e0242ec93675389880d6b3",
   "terms/de/index.html": "db822d8f5a1b42605aaf616970e820187edc2381653f166d72df45067d31a9c4",
   "terms/es/index.html": "01e2457dce0b32c2ca6e145ebd1812f56e22a9fdf6408ae10c233d6ad07541af",
@@ -422,7 +422,7 @@
   "xox-grp.js": "bc83069f22c675a01b4138025459898d3a62c64b002f7c07704d160ede4ae7da",
   "xox-guard.js": "982871ec7bc536f73c9d021d5f973c78f26dff6ebd9515d9a4281c7ba0e3dd64",
   "xox-guide.js": "1eabeab0adf1de4ee5bd34ef49278c9cc6f8b4af05fe9c8207b349615ef5e40e",
-  "xox-hub.js": "5795e4c017554ccc1fb3e9227f46a85b25f663efd1daa7091a118904eac64350",
+  "xox-hub.js": "9d01198ad03ddd32f1a570aec10c7cf2f5e3b53ea9fc8de1606bc6a06d7d4007",
   "xox-identities.js": "4173ac45193bc8363d5b1483ddadf6e82e48e20db0e9e8b68485542ee8332a34",
   "xox-license-client.js": "1651d476f2c8261587e075f647ddad89b86dc726d9235ab3c859386e49ff6ac0",
   "xox-miniapp.html": "83d648b84bd886cd8edea37839795d26320d1c1f400ef19085fa21fc5c839401",
@@ -442,6 +442,6 @@
   "xox-upd.js": "3b3fc378f678a7f31fd160e2ff28ea878f2928b4e463cd9ade75719dc9caa7d7",
   "xox-vault-crypto.js": "97707f79836dafe0b8c8ab8d907801980bac16798c7e84aa3045d0a5dd0e571a",
   "xox-vault.js": "9bab5f94d22767098f726320ab76cd282c6f57773b02389e5005e04af42e0a18",
-  "xoxme.js": "6e0e4b04a09ca5b00dc6ce3a468a72f4becc35bb17843068a778ba9f641763dc"
+  "xoxme.js": "602699a02eefbfe760b7aa2c4f15c962fea2efadf77b7dd3e9372c300b2bf868"
  }
 }
